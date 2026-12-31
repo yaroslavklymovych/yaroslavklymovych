@@ -1,23 +1,30 @@
 ## Hi, my name is Yaroslav Klymovych
 
 
-## 🛠 Tech Stack
+<h2>🛠 Tech Stack</h2>
 
-### Programming Languages
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![Go](https://shields.io)
-![Solidity](https://shields.io)
+<h3>Programming Languages</h3>
+<p>
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="Go" />
+  <img src="https://shields.io" alt="Solidity" />
+</p>
 
-### Frameworks & Libraries
-![Django](https://shields.io)
-![Node.js](https://shields.io)
-![PyTorch](https://shields.io)
-![Machine Learning](https://shields.io)
+<h3>Frameworks & Libraries</h3>
+<p>
+  <img src="https://shields.io" alt="Django" />
+  <img src="https://shields.io" alt="Node.js" />
+  <img src="https://shields.io" alt="PyTorch" />
+  <img src="https://shields.io" alt="Machine Learning" />
+</p>
 
-### Tools
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<h3>Tools</h3>
+<p>
+  <img src="https://shields.io" alt="Git" />
+  <img src="https://shields.io" alt="GitHub" />
+</p>
+
 
 
 ## Some info
