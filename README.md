@@ -24,9 +24,10 @@
 
 ## Some info
 
-### Currently learning django and ML
+#### Currently learning django and ML
 
-### Fun fact: Participant, Mathematics-Driven Research Seminar (Baltic Institute of Mathematics & Taras Shevchenko National University of Kyiv).
+####
+Fun fact: Participant, Mathematics-Driven Research Seminar (Baltic Institute of Mathematics & Taras Shevchenko National University of Kyiv).
 
 <!--
 **yaroslavklymovych/yaroslavklymovych** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
