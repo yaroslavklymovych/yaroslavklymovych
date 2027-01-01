@@ -28,6 +28,8 @@
 ## Some info
 
 #### Currently learning django and ML
+#### Looking to cowork/work with some backend development
+#### How to reach me: yaroslavklymovych1@gmail.com 
 
 ####
 Fun fact: Participant, Mathematics-Driven Research Seminar (Baltic Institute of Mathematics & Taras Shevchenko National University of Kyiv).
